@@ -53,7 +53,7 @@
 <!-- 按 GitHub Star 数自动排序，由 GitHub Actions 定时更新 -->
 | Project | Stars | Notes |
 | :--- | :---: | :--- |
-| [**codebase-graph-prd-rules**](https://github.com/xsoway/codebase-graph-prd-rules) | ⭐ 62 | 面向源码验证的 AI-agent Skills，把项目代码变成可追溯的业务规则。 |
+| [**codebase-graph-prd-rules**](https://github.com/xsoway/codebase-graph-prd-rules) | ⭐ 64 | 面向源码验证的 AI-agent Skills，把项目代码变成可追溯的业务规则。 |
 | [**auto-api-test-harness**](https://github.com/xsoway/auto-api-test-harness) | ⭐ 18 | 面向 Agent 的接口测试与用例自进化框架（Python + pytest + YAML）。 |
 | [**article-style-approach**](https://github.com/xsoway/article-style-approach) | ⭐ 7 | 个人写作与分级去 AI 味（L1–L6）的可复现方法论与硬门禁。 |
 | [**locust-perf-framework**](https://github.com/xsoway/locust-perf-framework) | ⭐ 5 | Python + Locust 性能测试工程：压测方案 → 数据 → 中文报告 → LLM 辅助总结。 |
@@ -76,7 +76,7 @@
 <!-- GITHUB_STATS:START -->
 <p align="center">
   <img src="https://img.shields.io/badge/Public_Repos-174-2F6F5E?style=flat-square&labelColor=181717" alt="Public Repos: 174" />
-  <img src="https://img.shields.io/badge/Total_Stars-120-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 120" />
+  <img src="https://img.shields.io/badge/Total_Stars-122-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 122" />
   <img src="https://img.shields.io/badge/Followers-4-2F6F5E?style=flat-square&labelColor=181717" alt="Followers: 4" />
 </p>
 <!-- GITHUB_STATS:END -->
