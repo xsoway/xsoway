@@ -57,18 +57,18 @@
 <!-- 按 GitHub Star 数自动排序，由 GitHub Actions 定时更新 -->
 | Project | Stars | Notes |
 | :--- | :---: | :--- |
-| [codebase-graph-prd-rules](https://github.com/xsoway/codebase-graph-prd-rules) | ⭐13 | 面向源码验证的 AI-agent Skills,把项目代码变成可追溯的业务规则。 |
-| [locust-perf-framework](https://github.com/xsoway/locust-perf-framework) | ⭐3 | Python + Locust 性能测试工程;压测方案 → 数据 → 中文报告 → LLM 辅助总结。 |
-| [skill-spec](https://github.com/xsoway/skill-spec) | ⭐2 | Codex Skill 包的统一工程规范(渐进式披露与测试)。 |
-| [oss-release-prep](https://github.com/xsoway/oss-release-prep) | ⭐1 | 开源发布检查与双语 README 生成器(Codex Skill)。 |
-| [obsidian-ai-vault-scaffold](https://github.com/xsoway/obsidian-ai-vault-scaffold) | ⭐1 | 可复用的 Obsidian AI 知识库 Vault 骨架与自动化。 |
-| [echo-me-skill](https://github.com/xsoway/echo-me-skill) | ⭐1 | 把聊天记录、日记、照片蒸馏成可运行的数字自画像 Skill。 |
-| [llm-wiki-knowledge-vault](https://github.com/xsoway/llm-wiki-knowledge-vault) | ⭐1 | LLM 驱动、可长期沉淀的 Wiki 知识库工具。 |
-| [weread_to_notion](https://github.com/xsoway/weread_to_notion) | ⭐1 | 将微信读书划线同步到 Notion。 |
-| [editor-html](https://github.com/xsoway/editor-html) | ⭐1 | 面向产研测的 HTML 编辑器。 |
-| [wx_upload_cover_tool](https://github.com/xsoway/wx_upload_cover_tool) | ⭐1 | 公众号封面生成工具。 |
-| [WeMD](https://github.com/xsoway/WeMD) | – | 更优雅的 Markdown 公众号编辑器。 |
-| [kk-ai](https://github.com/xsoway/kk-ai) | – | 将高频开发任务沉淀为可复用的 AI 工作能力。 |
+| [codebase-graph-prd-rules](https://github.com/xsoway/codebase-graph-prd-rules) | ⭐62 | 面向源码验证的 AI-agent Skills,把项目代码变成可追溯的业务规则。 |
+| [auto-api-test-harness](https://github.com/xsoway/auto-api-test-harness) | ⭐18 | Agent-oriented API testing & case evolution framework (Python + pytest + YAML) |
+| [article-style-approach](https://github.com/xsoway/article-style-approach) | ⭐7 | 个人文章写作 + 去 AI 味的可复现方法论：机制与数据分离、证据优先、分级去 AI 味(L1-L6) + 语气硬门禁 \| Reproducible methodology for writing in your own voice & removing AI flavor |
+| [locust-perf-framework](https://github.com/xsoway/locust-perf-framework) | ⭐5 | Python + Locust 性能测试工程;压测方案 → 数据 → 中文报告 → LLM 辅助总结。 |
+| [skill-spec](https://github.com/xsoway/skill-spec) | ⭐5 | Codex Skill 包的统一工程规范(渐进式披露与测试)。 |
+| [oss-release-prep](https://github.com/xsoway/oss-release-prep) | ⭐3 | 开源发布检查与双语 README 生成器(Codex Skill)。 |
+| [llm-wiki-knowledge-vault](https://github.com/xsoway/llm-wiki-knowledge-vault) | ⭐2 | LLM 驱动、可长期沉淀的 Wiki 知识库工具。 |
+| [unfamiliar-system-testing](https://github.com/xsoway/unfamiliar-system-testing) | ⭐2 | A model-agnostic skill for testing unfamiliar systems: minimal test model, guided test points, explicit unknown management — evidence over instinct. |
+| [obsidian-ai-vault-scaffold](https://github.com/xsoway/obsidian-ai-vault-scaffold) | ⭐2 | 可复用的 Obsidian AI 知识库 Vault 骨架与自动化。 |
+| [xsoway.github.io](https://github.com/xsoway/xsoway.github.io) | ⭐1 | – |
+| [cli-themes](https://github.com/xsoway/cli-themes) | ⭐1 | Standalone Gruvbox themes and an Agent Skill for Codex CLI, Claude Code, Pi, agy and Ghostty. |
+| [agent-entry-cli](https://github.com/xsoway/agent-entry-cli) | ⭐1 | 为现有 Python 项目提供可嵌入的 Agent 终端入口：显式工具、逐次授权与上下文管理。 |
 <!-- SELECTED_PROJECTS:END -->
 
 <p align="center">
