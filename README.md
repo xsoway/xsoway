@@ -1,3 +1,7 @@
+---
+updated: 2026-12-18 16:30:28
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=F8F8F2&center=true&vCenter=true&multiline=false&repeat=true&width=620&height=60&lines=Hi+%F0%9F%91%8B+I'm+Alan+Hsu;Test+%26+Quality+-+AI+Agent+Builder;Open+Source+%26+Skills+Explorer">
@@ -26,7 +30,14 @@
 
 > 把 AI 的能力，做成**能落地、能验证、能复用**的工程工具。
 
-我是一名**测试开发工程师**，持续研究 **AI Agent、Skills 与个人知识工具**。这里放的是我正在做的项目；更完整的过程、复盘与随感，写在我的 [博客](https://xsoway.github.io)。
+X.
+A free soul on the way.
+离开乏味的皮囊，自由的灵魂在路上。
+关注Al、Agent、软件工程、测试开发、开源与独
+立创造。
+记录技术实践，分享独立思考，探索未知的可能。
+
+这里放的是我正在做的项目；更完整的过程、复盘与随感，写在我的 [博客](https://xsoway.github.io)。
 
 <!-- 可视化标题分隔条 -->
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
@@ -110,4 +121,3 @@
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/xsoway/xsoway@main/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 </p>
-
