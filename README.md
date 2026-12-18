@@ -53,7 +53,8 @@
 
 ### 🏆 Selected Projects
 
-<!-- 按 GitHub Star 数排序,来自公开仓库实时数据 -->
+<!-- SELECTED_PROJECTS:START -->
+<!-- 按 GitHub Star 数自动排序，由 GitHub Actions 定时更新 -->
 | Project | Stars | Notes |
 | :--- | :---: | :--- |
 | [codebase-graph-prd-rules](https://github.com/xsoway/codebase-graph-prd-rules) | ⭐13 | 面向源码验证的 AI-agent Skills,把项目代码变成可追溯的业务规则。 |
@@ -68,6 +69,7 @@
 | [wx_upload_cover_tool](https://github.com/xsoway/wx_upload_cover_tool) | ⭐1 | 公众号封面生成工具。 |
 | [WeMD](https://github.com/xsoway/WeMD) | – | 更优雅的 Markdown 公众号编辑器。 |
 | [kk-ai](https://github.com/xsoway/kk-ai) | – | 将高频开发任务沉淀为可复用的 AI 工作能力。 |
+<!-- SELECTED_PROJECTS:END -->
 
 <p align="center">
   <a href="https://github.com/xsoway?tab=repositories"><img src="https://img.shields.io/badge/更多仓库-kiasy_Explore_All-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"></a>

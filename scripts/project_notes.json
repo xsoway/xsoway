@@ -1,0 +1,21 @@
+{
+  "username": "xsoway",
+  "top_n": 12,
+  "exclude": [
+    "xsoway"
+  ],
+  "notes": {
+    "codebase-graph-prd-rules": "面向源码验证的 AI-agent Skills,把项目代码变成可追溯的业务规则。",
+    "locust-perf-framework": "Python + Locust 性能测试工程;压测方案 → 数据 → 中文报告 → LLM 辅助总结。",
+    "skill-spec": "Codex Skill 包的统一工程规范(渐进式披露与测试)。",
+    "oss-release-prep": "开源发布检查与双语 README 生成器(Codex Skill)。",
+    "obsidian-ai-vault-scaffold": "可复用的 Obsidian AI 知识库 Vault 骨架与自动化。",
+    "echo-me-skill": "把聊天记录、日记、照片蒸馏成可运行的数字自画像 Skill。",
+    "llm-wiki-knowledge-vault": "LLM 驱动、可长期沉淀的 Wiki 知识库工具。",
+    "weread_to_notion": "将微信读书划线同步到 Notion。",
+    "editor-html": "面向产研测的 HTML 编辑器。",
+    "wx_upload_cover_tool": "公众号封面生成工具。",
+    "WeMD": "更优雅的 Markdown 公众号编辑器。",
+    "kk-ai": "将高频开发任务沉淀为可复用的 AI 工作能力。"
+  }
+}

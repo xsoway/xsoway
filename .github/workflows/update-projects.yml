@@ -1,0 +1,43 @@
+name: update-selected-projects
+
+on:
+  schedule:
+    # 每 6 小时自动同步一次公开原创仓库并按 Star 数降序更新 README
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/update_projects.py"
+      - "scripts/project_notes.json"
+      - ".github/workflows/update-projects.yml"
+
+jobs:
+  update:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+
+      - name: set up python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: update selected projects table
+        run: python3 scripts/update_projects.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: commit updated README
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update selected projects by stars"
+          file_pattern: README.md
+          skip_fetch: true
+          skip_dirty_check: false
