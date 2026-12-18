@@ -25,6 +25,7 @@ jobs:
         with:
           github_user_name: xsoway
           outputs: |
+            github-contribution-grid-snake.svg
             github-contribution-grid-snake-dark.svg?palette=github-dark
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -33,6 +34,6 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: regenerate contribution snake"
-          file_pattern: github-contribution-grid-snake-dark.svg
+          file_pattern: github-contribution-grid-snake*.svg
           skip_fetch: true
           skip_dirty_check: false
