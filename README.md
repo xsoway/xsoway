@@ -62,8 +62,8 @@
 | [**llm-wiki-knowledge-vault**](https://github.com/xsoway/llm-wiki-knowledge-vault) | ⭐ 2 | LLM 驱动、可长期沉淀的 Wiki 知识库工具。 |
 | [**unfamiliar-system-testing**](https://github.com/xsoway/unfamiliar-system-testing) | ⭐ 2 | 面向陌生系统的测试 Skill：最小测试模型、测试点引导与显式未知管理。 |
 | [**obsidian-ai-vault-scaffold**](https://github.com/xsoway/obsidian-ai-vault-scaffold) | ⭐ 2 | 可复用的 Obsidian AI 知识库 Vault 骨架与自动化。 |
-| [**alan-running-page**](https://github.com/xsoway/alan-running-page) | ⭐ 1 | Alan 的运动记录 · 基于 running_page |
 | [**xsoway.github.io**](https://github.com/xsoway/xsoway.github.io) | ⭐ 1 | 个人技术博客与写作归档（xsoway.github.io）。 |
+| [**alan-running-page**](https://github.com/xsoway/alan-running-page) | ⭐ 1 | Alan 的运动记录 · 基于 running_page |
 | [**cli-themes**](https://github.com/xsoway/cli-themes) | ⭐ 1 | 适用于 Codex CLI、Claude Code、Ghostty 等终端的 Gruvbox 主题与 Skill。 |
 <!-- SELECTED_PROJECTS:END -->
 
