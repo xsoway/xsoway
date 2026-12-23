@@ -54,13 +54,13 @@
 | Project | Stars | Notes |
 | :--- | :---: | :--- |
 | [**codebase-graph-prd-rules**](https://github.com/xsoway/codebase-graph-prd-rules) | ⭐ 64 | 面向源码验证的 AI-agent Skills，把项目代码变成可追溯的业务规则。 |
-| [**auto-api-test-harness**](https://github.com/xsoway/auto-api-test-harness) | ⭐ 19 | 面向 Agent 的接口测试与用例自进化框架（Python + pytest + YAML）。 |
+| [**auto-api-test-harness**](https://github.com/xsoway/auto-api-test-harness) | ⭐ 20 | 面向 Agent 的接口测试与用例自进化框架（Python + pytest + YAML）。 |
 | [**article-style-approach**](https://github.com/xsoway/article-style-approach) | ⭐ 7 | 个人写作与分级去 AI 味（L1–L6）的可复现方法论与硬门禁。 |
 | [**locust-perf-framework**](https://github.com/xsoway/locust-perf-framework) | ⭐ 5 | Python + Locust 性能测试工程：压测方案 → 数据 → 中文报告 → LLM 辅助总结。 |
 | [**skill-spec**](https://github.com/xsoway/skill-spec) | ⭐ 5 | Codex Skill 包的统一工程规范（渐进式披露与测试）。 |
+| [**unfamiliar-system-testing**](https://github.com/xsoway/unfamiliar-system-testing) | ⭐ 3 | 面向陌生系统的测试 Skill：最小测试模型、测试点引导与显式未知管理。 |
 | [**oss-release-prep**](https://github.com/xsoway/oss-release-prep) | ⭐ 3 | 开源发布检查与双语 README 生成器（Codex Skill）。 |
 | [**llm-wiki-knowledge-vault**](https://github.com/xsoway/llm-wiki-knowledge-vault) | ⭐ 2 | LLM 驱动、可长期沉淀的 Wiki 知识库工具。 |
-| [**unfamiliar-system-testing**](https://github.com/xsoway/unfamiliar-system-testing) | ⭐ 2 | 面向陌生系统的测试 Skill：最小测试模型、测试点引导与显式未知管理。 |
 | [**obsidian-ai-vault-scaffold**](https://github.com/xsoway/obsidian-ai-vault-scaffold) | ⭐ 2 | 可复用的 Obsidian AI 知识库 Vault 骨架与自动化。 |
 | [**xsoway.github.io**](https://github.com/xsoway/xsoway.github.io) | ⭐ 1 | 个人技术博客与写作归档（xsoway.github.io）。 |
 | [**alan-running-page**](https://github.com/xsoway/alan-running-page) | ⭐ 1 | Alan 的运动记录 · 基于 running_page |
@@ -76,7 +76,7 @@
 <!-- GITHUB_STATS:START -->
 <p align="center">
   <img src="https://img.shields.io/badge/Public_Repos-174-2F6F5E?style=flat-square&labelColor=181717" alt="Public Repos: 174" />
-  <img src="https://img.shields.io/badge/Total_Stars-123-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 123" />
+  <img src="https://img.shields.io/badge/Total_Stars-125-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 125" />
   <img src="https://img.shields.io/badge/Followers-4-2F6F5E?style=flat-square&labelColor=181717" alt="Followers: 4" />
 </p>
 <!-- GITHUB_STATS:END -->
