@@ -77,7 +77,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Public_Repos-174-2F6F5E?style=flat-square&labelColor=181717" alt="Public Repos: 174" />
   <img src="https://img.shields.io/badge/Total_Stars-125-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 125" />
-  <img src="https://img.shields.io/badge/Followers-4-2F6F5E?style=flat-square&labelColor=181717" alt="Followers: 4" />
+  <img src="https://img.shields.io/badge/Followers-5-2F6F5E?style=flat-square&labelColor=181717" alt="Followers: 5" />
 </p>
 <!-- GITHUB_STATS:END -->
 
