@@ -61,10 +61,10 @@
 | [**unfamiliar-system-testing**](https://github.com/xsoway/unfamiliar-system-testing) | ⭐ 3 | 面向陌生系统的测试 Skill：最小测试模型、测试点引导与显式未知管理。 |
 | [**oss-release-prep**](https://github.com/xsoway/oss-release-prep) | ⭐ 3 | 开源发布检查与双语 README 生成器（Codex Skill）。 |
 | [**llm-wiki-knowledge-vault**](https://github.com/xsoway/llm-wiki-knowledge-vault) | ⭐ 2 | LLM 驱动、可长期沉淀的 Wiki 知识库工具。 |
+| [**cli-themes**](https://github.com/xsoway/cli-themes) | ⭐ 2 | 适用于 Codex CLI、Claude Code、Ghostty 等终端的 Gruvbox 主题与 Skill。 |
 | [**obsidian-ai-vault-scaffold**](https://github.com/xsoway/obsidian-ai-vault-scaffold) | ⭐ 2 | 可复用的 Obsidian AI 知识库 Vault 骨架与自动化。 |
-| [**xsoway.github.io**](https://github.com/xsoway/xsoway.github.io) | ⭐ 1 | 个人技术博客与写作归档（xsoway.github.io）。 |
 | [**alan-running-page**](https://github.com/xsoway/alan-running-page) | ⭐ 1 | Alan 的运动记录 · 基于 running_page |
-| [**cli-themes**](https://github.com/xsoway/cli-themes) | ⭐ 1 | 适用于 Codex CLI、Claude Code、Ghostty 等终端的 Gruvbox 主题与 Skill。 |
+| [**xsoway.github.io**](https://github.com/xsoway/xsoway.github.io) | ⭐ 1 | 个人技术博客与写作归档（xsoway.github.io）。 |
 <!-- SELECTED_PROJECTS:END -->
 
 <p align="right">
@@ -76,7 +76,7 @@
 <!-- GITHUB_STATS:START -->
 <p align="center">
   <img src="https://img.shields.io/badge/Public_Repos-174-2F6F5E?style=flat-square&labelColor=181717" alt="Public Repos: 174" />
-  <img src="https://img.shields.io/badge/Total_Stars-125-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 125" />
+  <img src="https://img.shields.io/badge/Total_Stars-126-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 126" />
   <img src="https://img.shields.io/badge/Followers-5-2F6F5E?style=flat-square&labelColor=181717" alt="Followers: 5" />
 </p>
 <!-- GITHUB_STATS:END -->
