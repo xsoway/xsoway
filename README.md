@@ -63,8 +63,8 @@
 | [**llm-wiki-knowledge-vault**](https://github.com/xsoway/llm-wiki-knowledge-vault) | ⭐ 2 | LLM 驱动、可长期沉淀的 Wiki 知识库工具。 |
 | [**cli-themes**](https://github.com/xsoway/cli-themes) | ⭐ 2 | 适用于 Codex CLI、Claude Code、Ghostty 等终端的 Gruvbox 主题与 Skill。 |
 | [**obsidian-ai-vault-scaffold**](https://github.com/xsoway/obsidian-ai-vault-scaffold) | ⭐ 2 | 可复用的 Obsidian AI 知识库 Vault 骨架与自动化。 |
+| [**3-to-skill**](https://github.com/xsoway/3-to-skill) | ⭐ 1 | Three Chinese Agent Skills for design trade-offs, measurable project goals and empirical… |
 | [**agent-entry-cli**](https://github.com/xsoway/agent-entry-cli) | ⭐ 1 | 为现有 Python 项目提供可嵌入的 Agent 终端入口：显式工具与逐次授权。 |
-| [**alan-running-page**](https://github.com/xsoway/alan-running-page) | ⭐ 1 | Alan 的运动记录 · 基于 running_page |
 <!-- SELECTED_PROJECTS:END -->
 
 <p align="right">
@@ -75,8 +75,8 @@
 
 <!-- GITHUB_STATS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Public_Repos-174-2F6F5E?style=flat-square&labelColor=181717" alt="Public Repos: 174" />
-  <img src="https://img.shields.io/badge/Total_Stars-125-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 125" />
+  <img src="https://img.shields.io/badge/Public_Repos-175-2F6F5E?style=flat-square&labelColor=181717" alt="Public Repos: 175" />
+  <img src="https://img.shields.io/badge/Total_Stars-126-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 126" />
   <img src="https://img.shields.io/badge/Followers-4-2F6F5E?style=flat-square&labelColor=181717" alt="Followers: 4" />
 </p>
 <!-- GITHUB_STATS:END -->
