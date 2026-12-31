@@ -60,10 +60,10 @@
 | [**skill-spec**](https://github.com/xsoway/skill-spec) | ⭐ 5 | Codex Skill 包的统一工程规范（渐进式披露与测试）。 |
 | [**unfamiliar-system-testing**](https://github.com/xsoway/unfamiliar-system-testing) | ⭐ 3 | 面向陌生系统的测试 Skill：最小测试模型、测试点引导与显式未知管理。 |
 | [**oss-release-prep**](https://github.com/xsoway/oss-release-prep) | ⭐ 3 | 开源发布检查与双语 README 生成器（Codex Skill）。 |
+| [**3-to-skill**](https://github.com/xsoway/3-to-skill) | ⭐ 2 | Three Chinese Agent Skills for design trade-offs, measurable project goals and empirical… |
 | [**llm-wiki-knowledge-vault**](https://github.com/xsoway/llm-wiki-knowledge-vault) | ⭐ 2 | LLM 驱动、可长期沉淀的 Wiki 知识库工具。 |
 | [**cli-themes**](https://github.com/xsoway/cli-themes) | ⭐ 2 | 适用于 Codex CLI、Claude Code、Ghostty 等终端的 Gruvbox 主题与 Skill。 |
 | [**obsidian-ai-vault-scaffold**](https://github.com/xsoway/obsidian-ai-vault-scaffold) | ⭐ 2 | 可复用的 Obsidian AI 知识库 Vault 骨架与自动化。 |
-| [**3-to-skill**](https://github.com/xsoway/3-to-skill) | ⭐ 1 | Three Chinese Agent Skills for design trade-offs, measurable project goals and empirical… |
 | [**agent-entry-cli**](https://github.com/xsoway/agent-entry-cli) | ⭐ 1 | 为现有 Python 项目提供可嵌入的 Agent 终端入口：显式工具与逐次授权。 |
 <!-- SELECTED_PROJECTS:END -->
 
@@ -76,8 +76,8 @@
 <!-- GITHUB_STATS:START -->
 <p align="center">
   <img src="https://img.shields.io/badge/Public_Repos-175-2F6F5E?style=flat-square&labelColor=181717" alt="Public Repos: 175" />
-  <img src="https://img.shields.io/badge/Total_Stars-126-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 126" />
-  <img src="https://img.shields.io/badge/Followers-4-2F6F5E?style=flat-square&labelColor=181717" alt="Followers: 4" />
+  <img src="https://img.shields.io/badge/Total_Stars-127-2F6F5E?style=flat-square&labelColor=181717" alt="Total Stars: 127" />
+  <img src="https://img.shields.io/badge/Followers-5-2F6F5E?style=flat-square&labelColor=181717" alt="Followers: 5" />
 </p>
 <!-- GITHUB_STATS:END -->
 
